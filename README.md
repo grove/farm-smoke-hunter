@@ -13,4 +13,4 @@ ledger.cancel('booking-1'); // { status: 'cancelled' }
 
 The [public contract](docs/contracts.md) is authoritative. [Design notes](docs/design-notes.md) explain the current representation and a few historical decisions. See [CONTRIBUTING.md](CONTRIBUTING.md) to run the tests.
 
-This is a public, non-blind smoke-test checkout. See [smoke qualification and zero-spending policy](smoke/README.md). No agent workflow is active.
+This is a public, non-blind smoke-test checkout. See [smoke qualification and zero-spending policy](smoke/README.md). Hunter is installed for manual smoke qualification only; no automatic agent triggers are enabled.
