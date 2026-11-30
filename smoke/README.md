@@ -20,3 +20,9 @@ These credit caps are provisional runtime guards for a later smoke run, **not** 
 3. Resolve compilation or security findings; review all generated job permissions, memory/diagnostic/write routes, provider authentication and credit limits before separately approving any live candidate. Keep the real blind fixture offline.
 
 The two public smoke consumers are for non-blind calibration, not independent blind discovery. See [the comparative pilot protocol](https://github.com/grove/farm-example/blob/main/docs/comparative-pilot.md) and [Farm #4](https://github.com/grove/farm/issues/4).
+
+## Compile-only qualification — 2026-11-30
+
+[Run 46432843371](https://github.com/grove/farm-smoke-hunter/actions/runs/46432843371) at `ea897dafca870dc004e6bc944d26cabb6a610456`: ordinary suite 5/5 passing; gh-aw v1.2.2 compiled one candidate with one warning (dispatch conclusion concurrency discriminator). Lock SHA-256: `af804e8a97c758de3604b37d0c8c3543c3ed8435fc06b7eee025ff0ebfe1f9f9`.
+
+Static lock review: manual dispatch only; workflow permissions empty by default; agent read-only contents/issues/PRs and `copilot-requests: none`; safe-output job has no repository write permissions; detector enabled and fail-closed; no repo-memory push job. Agent/detector caps 30/10 AIC. Generated live jobs do upload diagnostic and evidence artifacts, and require Copilot authentication. No actual agent/runtime security, provider billing or artifact exposure qualification yet. Keep the lock inactive. Run sequentially; the concurrency warning is noted, not a reason to broaden concurrency.
